@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#14121f">
+<meta name="description" content="Будни Костяна: пиксельная аркада про AI-пайплайн, баги, джунов и митинги.">
+<title>Будни Костяна</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%2314121f'/%3E%3Crect x='1' y='1' width='6' height='5' fill='%231f6fb5'/%3E%3Crect x='2' y='2' width='1' height='2' fill='%232ce8f5'/%3E%3Crect x='5' y='2' width='1' height='2' fill='%232ce8f5'/%3E%3Crect x='2' y='6' width='4' height='1' fill='%23f77622'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; background: #14121f; overflow: hidden; overscroll-behavior: none; }
+  body { display: flex; align-items: center; justify-content: center; touch-action: none; user-select: none; -webkit-user-select: none; }
+  #game { display: block; image-rendering: pixelated; image-rendering: crisp-edges; touch-action: none; outline: none; }
+  #rotate { display: none; position: fixed; inset: 0; background: #14121f; color: #fee761; font: 700 18px/1.5 monospace; align-items: center; justify-content: center; text-align: center; padding: 24px; }
+  @media (orientation: portrait) and (max-width: 600px) { #rotate { display: flex; } }
+  noscript { color: #f4f4f4; font-family: monospace; }
+</style>
+</head>
+<body>
+<canvas id="game" width="640" height="360"></canvas>
+<div id="rotate">Поверни телефон боком.<br>Костяну нужен широкий экран.</div>
+<noscript>Игре нужен JavaScript.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
